@@ -21,7 +21,7 @@ CarbonAURA introduces:
 - Frontend: HTML, CSS, JavaScript
 - Database: MySQL
 - Dynamic Updates: AJAX
-- Visualization: Chart.js (or similar)
+- Visualization: Chart.js 
 
 ## My Contribution
 - Built the **entire backend in Java**
